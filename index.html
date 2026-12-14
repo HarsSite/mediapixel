@@ -27,22 +27,33 @@
     <div class="auth-card mx-auto">
       <div class="text-center mb-4">
         <img class="js-logo auth-logo" alt="Media Pixel imprimerie">
-        <h2 class="h5 mb-1">Bienvenue</h2>
-        <h7 class="text-muted mb-0">Media Pixel - Andaboly Toliara</h7>
+        <h2 class="auth-title">Bienvenue</h2>
+        <p class="auth-sub">Connectez-vous pour accéder à votre espace</p>
       </div>
       <form id="loginForm">
-        <label class="form-label" for="loginUsername">Identifiant</label>
-        <input id="loginUsername" class="form-control mb-3" autocomplete="username" required>
-        <label class="form-label" for="loginPassword">Mot de passe</label>
-        <input id="loginPassword" type="password" class="form-control mb-3" autocomplete="current-password" required>
+        <label class="auth-label" for="loginUsername">Identifiant</label>
+        <div class="auth-field">
+          <i class="bi bi-person auth-icon" aria-hidden="true"></i>
+          <input id="loginUsername" class="form-control" autocomplete="username" placeholder="Votre identifiant" required>
+        </div>
+        <label class="auth-label" for="loginPassword">Mot de passe</label>
+        <div class="auth-field">
+          <i class="bi bi-lock auth-icon" aria-hidden="true"></i>
+          <input id="loginPassword" type="password" class="form-control" autocomplete="current-password" placeholder="Votre mot de passe" required>
+          <button type="button" class="auth-eye" aria-label="Afficher ou masquer le mot de passe"
+            onclick="var i=document.getElementById('loginPassword'),s=i.type==='password';i.type=s?'text':'password';this.firstElementChild.className='bi '+(s?'bi-eye-slash':'bi-eye');">
+            <i class="bi bi-eye" aria-hidden="true"></i>
+          </button>
+        </div>
         <div id="loginOfflineNote" class="alert alert-secondary login-offline-note d-none">
           <i class="bi bi-wifi-off me-1"></i>Vous êtes hors ligne. Seuls les comptes déjà utilisés sur cet appareil peuvent se connecter ; vos opérations seront envoyées au retour d’Internet.
         </div>
         <div id="loginError" class="alert alert-danger d-none"></div>
-        <button id="loginBtn" class="btn btn-primary w-100" type="submit" data-busy-label="Connexion…">Se connecter</button>
+        <button id="loginBtn" class="btn btn-primary auth-submit w-100" type="submit" data-busy-label="Connexion…">Se connecter <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></button>
       </form>
       <button type="button" class="btn btn-outline-secondary w-100 mt-3 js-install d-none"><i class="bi bi-download me-1"></i>Installer l’application</button>
       <p class="small text-muted text-center mt-3 mb-0 js-ios-hint d-none">Pour installer sur iPhone : touchez <i class="bi bi-box-arrow-up"></i> <strong>Partager</strong>, puis <strong>Sur l’écran d’accueil</strong>.</p>
+      <p class="auth-foot">Media Pixel · Andaboly Toliara</p>
     </div>
   </section>
 

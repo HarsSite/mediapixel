@@ -1,7 +1,7 @@
 /* Service worker — Media Pixel : l'application s'ouvre sans Internet.
  * IMPORTANT : à chaque mise en ligne d'une nouvelle version des fichiers, changez VERSION ci-dessous.
  * Les appareils détectent alors la mise à jour et proposent de recharger. */
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL_CACHE = 'mp-shell-' + VERSION;
 const CDN_CACHE = 'mp-cdn-v1';
 
