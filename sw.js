@@ -1,14 +1,14 @@
 /* Service worker — Media Pixel : l'application s'ouvre sans Internet.
  * IMPORTANT : à chaque mise en ligne d'une nouvelle version des fichiers, changez VERSION ci-dessous.
  * Les appareils détectent alors la mise à jour et proposent de recharger. */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL_CACHE = 'mp-shell-' + VERSION;
 const CDN_CACHE = 'mp-cdn-v1';
 
 const SHELL = [
   './', 'index.html', 'styles.css', 'app.js', 'offline-store.js', 'pwa.js',
   'config.js', 'logo.js', 'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'
+  'icons/favicon-64.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'
 ];
 
 // Bibliothèques externes utilisées par l'application (copiées sur l'appareil à l'installation)
